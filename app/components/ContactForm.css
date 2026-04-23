@@ -1,0 +1,126 @@
+/* ── Contact Form ── */
+.contact-form {
+  max-width: 700px;
+}
+
+.contact-form__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-lg);
+}
+
+.contact-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.contact-form__field:last-child:not(.contact-form__row .contact-form__field) {
+  margin-bottom: var(--space-xl);
+}
+
+.contact-form__label {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--chocolate-mid);
+}
+
+.contact-form__input {
+  padding: 14px 18px;
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  color: var(--chocolate);
+  background: var(--warm-white);
+  border: 1.5px solid rgba(44, 24, 16, 0.1);
+  border-radius: var(--radius-md);
+  transition: all var(--duration-fast) ease;
+  outline: none;
+  width: 100%;
+}
+
+.contact-form__input::placeholder {
+  color: var(--cream-muted);
+}
+
+.contact-form__input:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(200, 169, 110, 0.12);
+}
+
+.contact-form__select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='10' height='6' viewBox='0 0 10 6' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L5 5L9 1' stroke='%234A3228' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  padding-right: 40px;
+  cursor: pointer;
+}
+
+.contact-form__textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.contact-form__submit {
+  width: 100%;
+}
+
+/* Success */
+.contact-form__success {
+  text-align: center;
+  padding: var(--space-3xl) var(--space-xl);
+  background: var(--warm-white);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(200, 169, 110, 0.2);
+}
+
+.contact-form__success-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto var(--space-lg);
+  background: var(--gold);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: var(--charcoal);
+  font-weight: 700;
+}
+
+.contact-form__success h3 {
+  margin-bottom: var(--space-sm);
+}
+
+.contact-form__success p {
+  color: var(--chocolate-mid);
+}
+
+/* Dark Variant */
+.contact-form--dark .contact-form__label {
+  color: var(--cream-muted);
+}
+
+.contact-form--dark .contact-form__input {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.12);
+  color: var(--cream);
+}
+
+.contact-form--dark .contact-form__input::placeholder {
+  color: rgba(255, 255, 255, 0.25);
+}
+
+.contact-form--dark .contact-form__input:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(200, 169, 110, 0.15);
+}
+
+@media (max-width: 640px) {
+  .contact-form__row {
+    grid-template-columns: 1fr;
+  }
+}

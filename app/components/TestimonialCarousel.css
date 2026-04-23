@@ -1,0 +1,198 @@
+/* ── Testimonial Section — Premium ── */
+.testimonial-section {
+  position: relative;
+  padding: var(--space-section) 0;
+  background: var(--charcoal);
+  overflow: hidden;
+}
+
+.testimonial-section__bg {
+  position: absolute;
+  inset: 0;
+}
+
+.testimonial-section__pattern {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 20% 50%, rgba(200,169,110,0.06) 0%, transparent 50%),
+              radial-gradient(circle at 80% 50%, rgba(200,169,110,0.04) 0%, transparent 50%);
+}
+
+.testimonial-section__header {
+  text-align: center;
+  margin-bottom: var(--space-3xl);
+}
+
+.testimonial-section__header .overline { color: var(--gold-light); }
+.testimonial-section__header h2 { color: var(--cream); }
+
+/* Stage */
+.testimonial-stage {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 var(--space-4xl);
+}
+
+.testimonial-stage__quotemark {
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+/* Card */
+.testimonial-card {
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.testimonial-card__quote {
+  font-family: var(--font-accent);
+  font-size: clamp(1.2rem, 2.5vw, var(--text-2xl));
+  font-style: italic;
+  font-weight: 400;
+  color: var(--cream);
+  line-height: 1.8;
+  margin-bottom: var(--space-2xl);
+}
+
+.testimonial-card__author {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  justify-content: center;
+}
+
+.testimonial-card__avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+  color: var(--charcoal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-size: var(--text-base);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.testimonial-card__info {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.testimonial-card__info strong {
+  color: var(--cream);
+  font-size: var(--text-base);
+  font-weight: 600;
+}
+
+.testimonial-card__info span {
+  color: rgba(255,255,255,0.4);
+  font-size: var(--text-sm);
+}
+
+.testimonial-card__program {
+  color: var(--gold) !important;
+  font-size: var(--text-xs) !important;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-top: 2px;
+}
+
+/* Navigation dots */
+.testimonial-nav {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: var(--space-2xl);
+}
+
+.testimonial-nav__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.15);
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.4s ease;
+}
+
+.testimonial-nav__dot--active {
+  background: var(--gold);
+  width: 24px;
+  border-radius: 4px;
+}
+
+.testimonial-nav__dot:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+/* Arrow Buttons */
+.testimonial-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: 50%;
+  background: rgba(255,255,255,0.03);
+  color: rgba(255,255,255,0.4);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(8px);
+}
+
+.testimonial-arrow:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  background: rgba(200,169,110,0.08);
+}
+
+.testimonial-arrow--prev { left: 0; }
+.testimonial-arrow--next { right: 0; }
+
+/* Counter */
+.testimonial-counter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin-top: var(--space-xl);
+}
+
+.testimonial-counter__current {
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--gold);
+}
+
+.testimonial-counter__sep {
+  color: rgba(255,255,255,0.2);
+  font-size: var(--text-sm);
+}
+
+.testimonial-counter__total {
+  color: rgba(255,255,255,0.3);
+  font-size: var(--text-sm);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .testimonial-stage { padding: 0 var(--space-lg); }
+  .testimonial-arrow { display: none; }
+  .testimonial-stage__quotemark svg { width: 40px; height: 40px; }
+}

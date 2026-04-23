@@ -1,0 +1,53 @@
+/* ── Testimonials Page ── */
+.test-hero { position: relative; height: 55vh; min-height: 380px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.test-hero__bg { position: absolute; inset: 0; }
+.test-hero__overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(26,26,26,0.4) 0%, rgba(26,26,26,0.8) 100%); z-index: 1; }
+.test-hero__content { position: relative; z-index: 2; text-align: center; }
+.test-hero__content h1 { color: var(--cream); font-size: var(--text-5xl); margin-bottom: var(--space-md); }
+.test-hero__content p { color: var(--cream-muted); font-size: var(--text-lg); max-width: 550px; margin: 0 auto; }
+
+.testimonials-list { display: flex; flex-direction: column; gap: var(--space-2xl); }
+
+.testimonial-full {
+  background: var(--warm-white);
+  border: 1px solid rgba(44,24,16,0.05);
+  border-radius: var(--radius-lg);
+  padding: var(--space-2xl) var(--space-3xl);
+  text-align: center;
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.testimonial-full:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(44,24,16,0.08);
+  border-color: rgba(200,169,110,0.15);
+}
+
+.testimonial-full__avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold-light), var(--gold));
+  color: var(--charcoal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  margin: 0 auto var(--space-xl);
+}
+
+.testimonial-full__quote {
+  font-family: var(--font-accent);
+  font-size: var(--text-xl);
+  font-style: italic;
+  color: var(--chocolate);
+  line-height: 1.7;
+  margin-bottom: var(--space-xl);
+}
+
+.testimonial-full__meta { display: flex; flex-direction: column; gap: 4px; }
+.testimonial-full__meta strong { font-size: var(--text-base); color: var(--chocolate); }
+.testimonial-full__meta span { font-size: var(--text-sm); color: var(--chocolate-mid); }
+.testimonial-full__program { font-size: var(--text-xs) !important; color: var(--gold-dark) !important; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }

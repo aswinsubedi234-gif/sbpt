@@ -1,0 +1,43 @@
+/* ── Visiting Faculties Page ── */
+.vf-hero { position: relative; height: 55vh; min-height: 380px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.vf-hero__bg { position: absolute; inset: 0; }
+.vf-hero__overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(26,26,26,0.45) 0%, rgba(26,26,26,0.8) 100%); z-index: 1; }
+.vf-hero__content { position: relative; z-index: 2; text-align: center; }
+.vf-hero__content h1 { color: var(--cream); font-size: var(--text-5xl); margin-bottom: var(--space-md); }
+.vf-hero__content p { color: var(--cream-muted); font-size: var(--text-lg); max-width: 550px; margin: 0 auto; }
+
+.faculty-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-xl); }
+
+.faculty-card {
+  background: var(--warm-white);
+  border: 1px solid rgba(44,24,16,0.05);
+  border-radius: var(--radius-lg);
+  padding: var(--space-2xl);
+  text-align: center;
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.faculty-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 48px rgba(44,24,16,0.1);
+  border-color: rgba(200,169,110,0.2);
+}
+
+.faculty-card__avatar {
+  width: 80px; height: 80px; margin: 0 auto var(--space-lg);
+  background: linear-gradient(135deg, var(--cream-dark), var(--cream-muted));
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 2rem;
+  border: 3px solid rgba(200,169,110,0.15);
+}
+
+.faculty-card__name { font-family: var(--font-heading); font-size: var(--text-xl); font-weight: 600; margin-bottom: var(--space-xs); }
+.faculty-card__title { font-size: var(--text-sm); color: var(--gold-dark); font-weight: 500; margin-bottom: var(--space-md); }
+
+.faculty-card__achievements { list-style: none; display: flex; flex-direction: column; gap: var(--space-sm); text-align: left; }
+.faculty-card__achievements li { display: flex; align-items: flex-start; gap: var(--space-sm); font-size: var(--text-sm); color: var(--chocolate-mid); line-height: 1.5; }
+.faculty-card__achievements svg { flex-shrink: 0; margin-top: 3px; }
+
+@media (max-width: 1024px) { .faculty-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 768px) { .faculty-grid { grid-template-columns: 1fr; } }

@@ -1,0 +1,24 @@
+/* ── Apply Page ── */
+.apply-hero { position: relative; height: 50vh; min-height: 360px; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.apply-hero__bg { position: absolute; inset: 0; }
+.apply-hero__overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(26,26,26,0.45) 0%, rgba(26,26,26,0.8) 100%); z-index: 1; }
+.apply-hero__content { position: relative; z-index: 2; text-align: center; }
+.apply-hero__content h1 { color: var(--cream); font-size: var(--text-5xl); margin-bottom: var(--space-md); }
+.apply-hero__content p { color: var(--cream-muted); font-size: var(--text-lg); max-width: 600px; margin: 0 auto; }
+
+.apply-layout { display: grid; grid-template-columns: 1.3fr 1fr; gap: var(--space-3xl); align-items: start; }
+.apply-form-section h2 { margin-bottom: var(--space-sm); }
+.apply-note { font-size: var(--text-sm); color: var(--chocolate-mid); margin-bottom: var(--space-xl); padding: var(--space-md); background: rgba(200,169,110,0.06); border-radius: var(--radius-md); border-left: 3px solid var(--gold); }
+.apply-sidebar { display: flex; flex-direction: column; gap: var(--space-lg); }
+.apply-sidebar__card { background: var(--warm-white); border: 1px solid rgba(44,24,16,0.06); border-radius: var(--radius-lg); padding: var(--space-xl); }
+.apply-sidebar__card h3 { font-size: var(--text-lg); margin-bottom: var(--space-lg); }
+.apply-sidebar__card h4 { font-size: var(--text-base); margin-bottom: var(--space-sm); }
+.apply-sidebar__card p { font-size: var(--text-sm); color: var(--chocolate-mid); margin: 0; line-height: 1.7; }
+.apply-sidebar__card a { color: var(--gold-dark); }
+.apply-sidebar__card--dark { background: var(--chocolate); border-color: transparent; }
+.apply-sidebar__card--dark h4 { color: var(--cream); }
+.apply-sidebar__card--dark p { color: var(--cream-muted); }
+.apply-reasons { list-style: none; display: flex; flex-direction: column; gap: var(--space-md); }
+.apply-reasons li { display: flex; align-items: center; gap: var(--space-sm); font-size: var(--text-sm); color: var(--chocolate-mid); }
+.apply-reasons li svg { flex-shrink: 0; }
+@media (max-width: 768px) { .apply-layout { grid-template-columns: 1fr; } }

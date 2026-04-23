@@ -1,0 +1,44 @@
+/* ── Programs Page ── */
+.programs-hero {
+  position: relative;
+  height: 55vh;
+  min-height: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.programs-hero__bg { position: absolute; inset: 0; }
+
+.programs-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(26,26,26,0.4) 0%, rgba(26,26,26,0.8) 100%);
+  z-index: 1;
+}
+
+.programs-hero__content { position: relative; z-index: 2; text-align: center; }
+.programs-hero__content h1 { color: var(--cream); font-size: var(--text-5xl); margin-bottom: var(--space-md); }
+.programs-hero__content p { color: var(--cream-muted); font-size: var(--text-lg); max-width: 550px; margin: 0 auto; }
+
+.programs-page__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-xl); }
+
+.comparison-table-wrapper { overflow-x: auto; border-radius: var(--radius-lg); background: var(--warm-white); border: 1px solid rgba(44,24,16,0.06); }
+.comparison-table { width: 100%; border-collapse: collapse; min-width: 800px; }
+.comparison-table thead th { font-family: var(--font-body); font-size: var(--text-xs); font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--chocolate-mid); padding: var(--space-lg) var(--space-xl); text-align: left; border-bottom: 1px solid rgba(44,24,16,0.08); background: var(--cream-dark); }
+.comparison-table tbody tr { transition: background var(--duration-fast) ease; }
+.comparison-table tbody tr:hover { background: rgba(200,169,110,0.04); }
+.comparison-table tbody td { padding: var(--space-lg) var(--space-xl); font-size: var(--text-sm); color: var(--chocolate-mid); border-bottom: 1px solid rgba(44,24,16,0.04); vertical-align: middle; }
+.comparison-table__name { display: flex; align-items: center; gap: var(--space-sm); }
+.comparison-table__name strong { color: var(--chocolate); font-weight: 600; }
+.comparison-table__icon { font-size: 1.5rem; }
+.comparison-table__badge { display: inline-block; padding: 4px 12px; font-size: 0.7rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; border-radius: var(--radius-full); background: var(--cream-dark); color: var(--chocolate-mid); }
+.comparison-table__badge--comprehensive { background: rgba(200,169,110,0.15); color: var(--gold-dark); }
+.comparison-table__badge--intermediate { background: rgba(168,181,160,0.2); color: #5A6F52; }
+.comparison-table__badge--intensive { background: rgba(212,168,154,0.2); color: #8B5A4A; }
+.comparison-table__badge--specialized { background: rgba(139,115,85,0.15); color: var(--soft-brown); }
+.comparison-table__cert { font-size: var(--text-xs) !important; max-width: 200px; }
+
+@media (max-width: 1024px) { .programs-page__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 768px) { .programs-page__grid { grid-template-columns: 1fr; } }
